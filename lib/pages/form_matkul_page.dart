@@ -3,7 +3,7 @@ import '../models/mata_kuliah.dart';
 import '../services/storage_service.dart';
 
 class FormMatkulPage extends StatefulWidget {
-  final MataKuliah? matkul; // Jika null = mode Tambah, jika ada = mode Edit
+  final MataKuliah? matkul;
 
   const FormMatkulPage({super.key, this.matkul});
 

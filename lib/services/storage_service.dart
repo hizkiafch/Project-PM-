@@ -23,7 +23,6 @@ class StorageService extends ChangeNotifier {
     final sudahInisialisasi = prefs.getBool('tugasku_initialized') ?? false;
 
     if (!sudahInisialisasi) {
-      // Data awal saat aplikasi pertama kali dipasang
       _daftarMatkul = [
         MataKuliah(
           id: '1',
@@ -106,7 +105,6 @@ class StorageService extends ChangeNotifier {
     );
   }
 
-  // ==================== CRUD MATA KULIAH ====================
   Future<void> tambahMatkul(MataKuliah matkul) async {
     _daftarMatkul.add(matkul);
     await _simpanKePrefs();
@@ -128,7 +126,6 @@ class StorageService extends ChangeNotifier {
     notifyListeners();
   }
 
-  // ==================== CRUD TUGAS ====================
   Future<void> tambahTugas(Tugas tugas) async {
     _daftarTugas.insert(0, tugas);
     if (tugas.pengingatAktif && !tugas.isSelesai) {

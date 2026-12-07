@@ -23,7 +23,7 @@ class TugasKuApp extends StatelessWidget {
         colorSchemeSeed: Colors.indigo,
         useMaterial3: true,
       ),
-      home: const MainNavigation(),
+      home: const MainNavigation(), // Wajib MainNavigation, bukan DashboardPage
     );
   }
 }
